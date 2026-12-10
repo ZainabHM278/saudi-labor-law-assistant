@@ -1,0 +1,21 @@
+{
+  "name": "saudi-labor-law-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual (Arabic/English) AI assistant that answers Saudi Labor Law questions with cited sources, built on AWS.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Zainab",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.28.0",
+  "type": "module"
+}
