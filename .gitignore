@@ -156,3 +156,6 @@ vite.config.ts.timestamp-*
 .nx/workspace-data
 .nx/migrate-runs
 .DS_Store
+
+# Raw law downloads (the ingestion script re-downloads them)
+data/raw/ 
