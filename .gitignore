@@ -158,4 +158,4 @@ vite.config.ts.timestamp-*
 .DS_Store
 
 # Raw law downloads (the ingestion script re-downloads them)
-data/raw/ 
+data/raw/
